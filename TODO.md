@@ -1,2 +1,2 @@
-- [ ] Add travis CI
+- [x] Add travis CI
 - [ ] Add unit test 
