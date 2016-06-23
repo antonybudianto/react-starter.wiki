@@ -1,1 +1,1 @@
-Welcome to the react-starter wiki!
+Welcome to the React Starter wiki!
